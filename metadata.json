@@ -1,0 +1,6 @@
+{
+  "name": "NULIMID Broder Projects",
+  "description": "Pusat manajemen operasional terpadu Studio Interior, Arsitektur, Produksi, & Konstruksi Broder Project dengan integrasi Google Workspace dan pelacakan progres visual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
